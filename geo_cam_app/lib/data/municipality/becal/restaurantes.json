@@ -1,0 +1,50 @@
+{
+  "restaurantes": [
+{
+      "nombre": "Restaurante Maríte",
+      "direccion": "C. 18 entre 29, Sta Cruz, 24935 Bécal, Camp.",
+      "telefono": "9990012812",
+      "imagen_principal": "lib/assets/images/BC/marite_principal.webp",
+      "imagenes": [
+        "lib/assets/images/BC/marite1.jpg",
+        "lib/assets/images/BC/marite2.jpg",
+        "lib/assets/images/BC/marite3.jpg"
+      ],
+      "horario": [
+        { "dia": "Lunes", "hora": "Cerrado" },
+        { "dia": "Martes", "hora": "10:00 - 18:00" },
+        { "dia": "Miércoles", "hora": "10:00 - 18:00" },
+        { "dia": "Jueves", "hora": "10:00 - 18:00" },
+        { "dia": "Viernes", "hora": "10:00 - 13:00" },
+        { "dia": "Sábado", "hora": " 10:00 - 13:00" },
+        { "dia": "Domingo", "hora": "10:00 - 13:00" }
+      ],
+      "descripcion": "Abierto a partir de las 10 a.m.",
+      "lat": 20.44433,
+      "lng": -90.01884
+    },
+    {
+      "nombre": "Marea - Mariscos y más",
+      "direccion": "C. 30, San Diego, 24936 Bécal, Camp.",
+      "telefono": " 9817504099",
+      "imagen_principal": "lib/assets/images/BC/marea_principal.webp",
+      "imagenes": [
+        "lib/assets/images/BC/marea1.jpg",
+        "lib/assets/images/BC/marea1.jpg",
+        "lib/assets/images/BC/marea2.jpg"
+      ],
+      "horario": [
+        { "dia": "Lunes", "hora": "Cerrado" },
+        { "dia": "Martes", "hora": "Cerrado" },
+        { "dia": "Miércoles", "hora": "Cerrado" },
+        { "dia": "Jueves", "hora": "Cerrado" },
+        { "dia": "Viernes", "hora": "12:00 - 17:00" },
+        { "dia": "Sábado", "hora": "12:00 - 17:00" },
+        { "dia": "Domingo", "hora": "12:00 - 17:00" }
+      ],
+      "descripcion": "Servicio solo los viernes sabados y domingos",
+      "lat": 20.43030,
+      "lng": -90.02946
+    }
+  ]
+}

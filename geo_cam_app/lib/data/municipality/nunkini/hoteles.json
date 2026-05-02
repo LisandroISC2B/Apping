@@ -1,0 +1,48 @@
+{
+  "hoteles": [
+    {
+    "nombre": "Hotel San Román",
+    "direccion": "Calle 14 entre 17 y 19, San Román, 24910 Nunkiní, Camp.",
+    "telefono": "9964312111",
+    "imagen_principal": "lib/assets/images/NK/sanroman_h_principal.jpg",
+    "imagenes": [
+      "lib/assets/images/NK/sanroman_h1.jpg"
+    ],
+    "horario": [
+      { "dia": "Lunes", "hora": "Abierto 24 horas" },
+      { "dia": "Martes", "hora": "Abierto 24 horas" },
+      { "dia": "Miércoles", "hora": "Abierto 24 horas" },
+      { "dia": "Jueves", "hora": "Abierto 24 horas" },
+      { "dia": "Viernes", "hora": "Abierto 24 horas" },
+      { "dia": "Sábado", "hora": "Abierto 24 horas" },
+      { "dia": "Domingo", "hora": "Abierto 24 horas" }
+    ],
+    "descripcion": "Ubicado en el corazón de Nunkiní, ofrece una estancia cómoda y accesible.",
+    "lat": 20.4021583,
+    "lng": -90.1441607
+  },
+  {
+    "nombre": "Hospedaje Los Flamboyanes",
+    "direccion": "Calle 19, San Román, 24910 Nunkiní, Camp.",
+    "telefono": "9961054321",
+    "imagen_principal": "lib/assets/images/NK/flamboyanes_principal.jpg",
+    "imagenes": [
+      "lib/assets/images/NK/flamboyanes1.jpg",
+      "lib/assets/images/NK/flamboyanes2.jpg",
+      "lib/assets/images/NK/flamboyanes3.jpg"
+    ],
+    "horario": [
+      { "dia": "Lunes", "hora": "Abierto 24 horas" },
+      { "dia": "Martes", "hora": "Abierto 24 horas" },
+      { "dia": "Miércoles", "hora": "Abierto 24 horas" },
+      { "dia": "Jueves", "hora": "Abierto 24 horas" },
+      { "dia": "Viernes", "hora": "Abierto 24 horas" },
+      { "dia": "Sábado", "hora": "Abierto 24 horas" },
+      { "dia": "Domingo", "hora": "Abierto 24 horas" }
+    ],
+    "descripcion": "Negocio local que ofrece servicios de alojamiento básico y descanso para visitantes.",
+    "lat": 20.401520,
+    "lng": -90.144850
+  }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "centrosreligiosos": [
+    {
+      "nombre": "Parroquia de San Diego de Alcalá",
+      "direccion": "San Francisco, 24910 Nunkiní, Camp.",
+      "telefono": "9993024589",
+      "imagen_principal": "lib/assets/images/NK/parroquia_principal.jpg",
+      "imagenes": [
+        "lib/assets/images/NK/parroquia1.jpg",
+        "lib/assets/images/NK/parroquia2.jpg",
+        "lib/assets/images/NK/parroquia3.jpg"
+      ],
+      "horario": [
+        { "dia": "Lunes", "hora": "09:00 - 13:00, 17:00 - 20:00" },
+        { "dia": "Martes", "hora": "09:00 - 13:00, 17:00 - 20:00" },
+        { "dia": "Miércoles", "hora": "09:00 - 13:00, 17:00 - 20:00" },
+        { "dia": "Jueves", "hora": "09:00 - 13:00, 17:00 - 20:00" },
+        { "dia": "Viernes", "hora": "09:00 - 13:00, 17:00 - 20:00" },
+        { "dia": "Sábado", "hora": "09:00 - 13:00, 17:00 - 20:00" },
+        { "dia": "Domingo", "hora": "07:00 - 12:00, 18:00 - 21:00" }
+      ],
+      "descripcion": "Principal recinto religioso de la comunidad, dedicado a San Diego de Alcalá.",
+      "lat": 20.4012286,
+      "lng": -90.1481726
+    },
+    {
+      "nombre": "Capilla de San Jose",
+      "direccion": "Chihuahua C-21 77, El Gato Negro, 24910 Nunkiní, Camp.",
+      "telefono": "9941089732",
+      "imagen_principal": "lib/assets/images/NK/sanjose_principal.jpg",
+      "imagenes": [
+        "lib/assets/images/NK/sanjose1.jpg",
+        "lib/assets/images/NK/sanjose2.jpg",
+        "lib/assets/images/NK/sanjose3.jpg"
+      ],
+      "horario": [
+        { "dia": "Lunes", "hora": "10:00 - 20:00" },
+        { "dia": "Martes", "hora": "10:00 - 20:00" },
+        { "dia": "Miércoles", "hora": "10:00 - 20:00" },
+        { "dia": "Jueves", "hora": "10:00 - 20:00" },
+        { "dia": "Viernes", "hora": "10:00 - 20:00" },
+        { "dia": "Sábado", "hora": "10:00 - 20:00" },
+        { "dia": "Domingo", "hora": "10:00 - 20:00" }
+      ],
+      "descripcion": "Capilla comunitaria ubicada en el sector de El Gato Negro.",
+      "lat": 20.3987524,
+      "lng": -90.1442848
+    },
+    {
+      "nombre": "Capilla Santa Maria de Guadalupe",
+      "direccion": "Diag. 18-A 6, La Guadalupe, 24903 Nunkiní, Camp.",
+      "telefono": "9967302062",
+      "imagen_principal": "lib/assets/images/NK/guadalupe_principal.jpg",
+      "imagenes": [
+        "lib/assets/images/NK/guadalupe1.jpg",
+        "lib/assets/images/NK/guadalupe2.jpg",
+        "lib/assets/images/NK/guadalupe3.jpg"
+      ],
+      "horario": [
+        { "dia": "Lunes", "hora": "07:00 - 17:00" },
+        { "dia": "Martes", "hora": "07:00 - 17:00" },
+        { "dia": "Miércoles", "hora": "07:00 - 17:00" },
+        { "dia": "Jueves", "hora": "07:00 - 17:00" },
+        { "dia": "Viernes", "hora": "07:00 - 17:00" },
+        { "dia": "Sábado", "hora": "07:00 - 17:00" },
+        { "dia": "Domingo", "hora": "07:00 - 17:00" }
+      ],
+      "descripcion": "Centro de culto dedicado a la Virgen de Guadalupe en la zona norte de la localidad.",
+      "lat": 20.4061472,
+      "lng": -90.1432155
+    }
+  ]
+}

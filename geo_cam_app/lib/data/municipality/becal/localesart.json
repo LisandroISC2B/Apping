@@ -1,0 +1,74 @@
+{
+  "locales": [
+    
+    {
+      "nombre": "Artesania Antonio Acosta",
+      "direccion": "Calle 29, La Fátima, 24930, Bécal, Campeche",
+      "telefono": "9994507266",
+      "imagen_principal": "lib/assets/images/BC/antonio_principal.jpg",
+      "imagenes": [
+        "lib/assets/images/BC/antonio1.jpg",
+        "lib/assets/images/BC/antonio2.jpg",
+        "lib/assets/images/BC/antonio3.jpg"
+      ],
+      "horario": [
+        { "dia": "Lunes", "hora": "09:00 - 20:00" },
+        { "dia": "Martes", "hora": "09:00 - 20:00" },
+        { "dia": "Miércoles", "hora": "09:00 - 20:00" },
+        { "dia": "Jueves", "hora": "09:00 - 20:00" },
+        { "dia": "Viernes", "hora": "09:00 - 20:00" },
+        { "dia": "Sábado", "hora": "09:00 - 20:00" },
+        { "dia": "Domingo", "hora": "09:00 - 20:00" }
+      ],
+      "descripcion": "Abierto al publico todos los días con los horarios establecidos.",
+      "lat": 20.44491,
+      "lng": -90.03169
+    },
+    {
+      "nombre": "Artesanas de las cuevas del sur de Bécal",
+      "direccion": "C. 35 entre 30 y 32, Zona Centro, 24930 Bécal, Camp.",
+      "telefono": "9967309172",
+      "imagen_principal": "lib/assets/images/BC/artesanas_principal.jpg",
+      "imagenes": [
+        "lib/assets/images/BC/artesanas1.jpg",
+        "lib/assets/images/BC/artesanas2.jpg",
+        "lib/assets/images/BC/artesanas3.jpg"
+      ],
+      "horario": [
+        { "dia": "Lunes", "hora": "11:00 - 16:00" },
+        { "dia": "Martes", "hora": "11:00 - 16:00" },
+        { "dia": "Miércoles", "hora": "11:00 - 16:00" },
+        { "dia": "Jueves", "hora": "11:00 - 16:00" },
+        { "dia": "Viernes", "hora": "11:00 - 16:00" },
+        { "dia": "Sábado", "hora": "11:00 - 16:00" },
+        { "dia": "Domingo", "hora": "Cerrado" }
+      ],
+      "descripcion": "Servicio disponible en horarios correspondientes",
+      "lat": 20.43954,
+      "lng": -90.02835
+    },
+    {
+      "nombre": "Artesanias de Chary",
+      "direccion": "24930, Zona Centro, 24930 Bécal, Camp.",
+      "telefono": " 9961022368",
+      "imagen_principal": "lib/assets/images/BC/chari_principal.webp",
+      "imagenes": [
+        "lib/assets/images/BC/chari1.jpg",
+        "lib/assets/images/BC/chari2.jpg",
+        "lib/assets/images/BC/chari3.jpg"
+      ],
+      "horario": [
+        { "dia": "Lunes", "hora": "09:00 - 20:00" },
+        { "dia": "Martes", "hora": "09:00 - 20:00" },
+        { "dia": "Miércoles", "hora": "09:00 - 20:00" },
+        { "dia": "Jueves", "hora": "09:00 - 20:00" },
+        { "dia": "Viernes", "hora": "09:00 - 20:00" },
+        { "dia": "Sábado", "hora": "09:00 - 20:00" },
+        { "dia": "Domingo", "hora": "09:00 - 20:00" }
+      ],
+      "descripcion": "Artesanias de Chary abierto todos los dias.",
+      "lat": 20.44069,
+      "lng": -90.02106
+    }
+  ]
+}

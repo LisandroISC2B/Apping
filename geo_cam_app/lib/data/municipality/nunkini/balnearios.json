@@ -1,0 +1,71 @@
+{
+  "balnearios": [
+    {
+      "nombre": "Balneario Arco Maya",
+      "direccion": "Calle 19, El Gato Negro, 24910 Nunkiní, Camp.",
+      "telefono": "9961076737",
+      "imagen_principal": "lib/assets/images/NK/arcomaya_principal.jpg",
+      "imagenes": [
+          "lib/assets/images/NK/arcomaya1.jpg",
+          "lib/assets/images/NK/arcomaya2.jpg",
+          "lib/assets/images/NK/arcomaya3.jpg"
+    ],
+      "horario": [
+        { "dia": "Lunes", "hora": "Cerrado" },
+        { "dia": "Martes", "hora": "Cerrado" },
+        { "dia": "Miércoles", "hora": "Cerrado" },
+        { "dia": "Jueves", "hora": "Cerrado" },
+        { "dia": "Viernes", "hora": "09:30 - 18:30" },
+        { "dia": "Sábado", "hora": "09:30 - 18:30" },
+        { "dia": "Domingo", "hora": "09:30 - 18:30" }
+      ],
+      "descripcion": "¡¡Abierto al público!! Piscinas disponibles en estos momentos, ven a refrescarte con nosotros, que el calor no te gane.",
+      "lat": 20.397797517840402, 
+      "lng": -90.13445607405743
+    },
+    {
+      "nombre": "Los Cocos",
+      "direccion": "Calle 20 entre 13 y 11, San Francisco, 24910 Nunkiní, Camp.",
+      "telefono": "9811088843",
+      "imagen_principal": "lib/assets/images/NK/coco_principal.jpg",
+      "imagenes": [
+          "lib/assets/images/NK/coco1.jpg",
+          "lib/assets/images/NK/coco2.jpg"
+    ],
+      "horario": [
+        { "dia": "Lunes", "hora": "10:00 - 20:00" },
+        { "dia": "Martes", "hora": "10:00 - 20:00" },
+        { "dia": "Miércoles", "hora": "10:00 - 20:00" },
+        { "dia": "Jueves", "hora": "10:00 - 20:00" },
+        { "dia": "Viernes", "hora": "10:00 - 20:00" },
+        { "dia": "Sábado", "hora": "10:00 - 20:00" },
+        { "dia": "Domingo", "hora": "10:00 - 20:00" }
+      ],
+      "descripcion": "Visitanos, te recibimos con los brazos abiertos.",
+      "lat": 20.406691420020653, 
+      "lng": -90.14734878296221
+    },
+        {
+      "nombre": "Centro Social Los Abuelos",
+      "direccion": "20 S/N, San Isidro, 24910 Nunkiní, Camp.",
+      "telefono": "9811311145",
+      "imagen_principal": "lib/assets/images/NK/abuelos_principal.jpg",
+      "imagenes": [
+          "lib/assets/images/NK/abuelo1.jpg",
+          "lib/assets/images/NK/abuelo2.jpg"
+    ],
+      "horario": [
+        { "dia": "Lunes", "hora": "Cerrado" },
+        { "dia": "Martes", "hora": "Cerrado" },
+        { "dia": "Miércoles", "hora": "Cerrado" },
+        { "dia": "Jueves", "hora": "Cerrado" },
+        { "dia": "Viernes", "hora": "12:00 - 20:00" },
+        { "dia": "Sábado", "hora": "12:00 - 20:00" },
+        { "dia": "Domingo", "hora": "12:00 - 20:00" }
+      ],
+      "descripcion": "Un lugar para disfrutar.",
+      "lat": 20.396012630781925, 
+      "lng": -90.15023214990099
+    }
+  ]
+}

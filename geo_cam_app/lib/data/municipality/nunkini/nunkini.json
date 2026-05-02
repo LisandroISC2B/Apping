@@ -1,0 +1,18 @@
+{
+  "name": "Nunkini",
+  "appbarimage": "lib/assets/images/DiseñoHF.png",
+  "title": "LOCALIDAD DE NUNKINI",
+  "image": "lib/assets/images/nunkini.jpg",
+  "description": "NUNKINÍ proviene del origen maya: NUN: nacer, I: ahí, KIN: sol; significa 'Ahí donde nace el sol'. Se encuentra a 10 km al poniente de la ciudad de Calkiní. Es conocido por su originalidad en el carnaval con los famosos disfrazados de osos y por su gran número de bailes y festividades a lo largo del año.",
+  "options": ["Más Visitados", "Guardado", "Historia"],
+  "historia": {
+    "titulo": "NUNKINI",
+    "imagen_principal": "lib/assets/images/festividadesNK/historiaNK.jpg",
+    "secciones": [
+      {
+        "subtitulo": "",
+        "contenido": "Para llegar al pueblo de Nunkiní, se hace un recorrido de 10 km al poniente de la ciudad de Calkiní. Aunque se desconoce con exactitud la fecha de la fundación del pueblo, se conjetura que pudiera haberse efectuado durante el Preclásico Maya, ya que, después de la desintegración de Mayapán, los siete hermanos Canul fundaron sus respectivos cacicazgos en el territorio de lo que hoy comprende varias poblaciones del Estado de Campeche, en el área denominada como Camino Real, siendo una de éstas precisamente Nunkiní. "
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "centrosreligiosos": [
+    {
+      "nombre": "Iglesia de la Natividad de Nuestra Señora",
+      "direccion": "30, 24930 Bécal, Camp.",
+      "telefono": "9964314305",
+      "imagen_principal": "lib/assets/images/BC/iglesia_principal.jpg",
+      "imagenes": [
+        "lib/assets/images/BC/iglesia1.jpg",
+        "lib/assets/images/BC/iglesia2.jpg",
+        "lib/assets/images/BC/iglesia3.jpg"
+      ],
+      "horario": [
+        { "dia": "Lunes", "hora": "06:00 - 20:10" },
+        { "dia": "Martes", "hora": "06:00 - 20:10" },
+        { "dia": "Miércoles", "hora": "06:00 - 20:10" },
+        { "dia": "Jueves", "hora": "06:00 - 20:10" },
+        { "dia": "Viernes", "hora": "06:00 - 20:10" },
+        { "dia": "Sábado", "hora": "06:00  - 20:30" },
+        { "dia": "Domingo", "hora": "06:00 - 20:30" }
+      ],
+      "descripcion": "Atencion al horario establecido.",
+      "lat": 20.44166,
+      "lng": -90.02737
+    }
+  ]
+}

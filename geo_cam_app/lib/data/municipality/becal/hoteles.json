@@ -1,0 +1,26 @@
+{
+  "hoteles": [
+    {
+      "nombre": "Hotel Fayo's",
+      "direccion": "CXR7+H3, 24936 Bécal, Camp.",
+      "telefono": "9961118889",
+      "imagen_principal": "lib/assets/images/BC/fayo_principal.jpg",
+      "imagenes": [
+        "lib/assets/images/BC/fayo1.jpg",
+        "lib/assets/images/BC/fayo2.jpg",
+        "lib/assets/images/BC/fayo3.jpg"],
+      "horario": [
+        { "dia": "Lunes", "hora": "0:00 - 24:00" },
+        { "dia": "Martes", "hora": "0:00 - 24:00" },
+        { "dia": "Miércoles", "hora": "0:00 - 24:00" },
+        { "dia": "Jueves", "hora": "0:00 - 24:00" },
+        { "dia": "Viernes", "hora": "0:00 - 24:00" },
+        { "dia": "Sábado", "hora": "0:00 - 24:00" },
+        { "dia": "Domingo", "hora": "0:00 - 24:00" }
+      ],
+      "descripcion": "Descubre “Hotel Fayo’s” al visitar la capital del sombrero, Becal. Ofrecemos el servicio de habitaciones haciendo de tu visita un lugar seguro y agradable conectando junto a la naturaleza.Un lugar propio para descansar",
+      "lat": 20.44136671548474, 
+      "lng": -90.0372020881144
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "restaurantes": [
+  {
+    "nombre": "Restaurant-Bar La palapa nunkini",
+    "direccion": "Morelos C-20 222-24, San Francisco, 24910 Nunkiní, Camp.",
+    "telefono": "8893226780",
+    "imagen_principal": "lib/assets/images/NK/palapa_principal.jpg",
+    "imagenes": [
+      "lib/assets/images/NK/palapa1.jpg",
+      "lib/assets/images/NK/palapa2.jpg",
+      "lib/assets/images/NK/palapa3.jpg"
+    ],
+    "horario": [
+      { "dia": "Lunes", "hora": "Cerrado" },
+      { "dia": "Martes", "hora": "12:00 - 23:00" },
+      { "dia": "Miércoles", "hora": "12:00 - 23:00" },
+      { "dia": "Jueves", "hora": "12:00 - 23:00" },
+      { "dia": "Viernes", "hora": "12:00 - 23:00" },
+      { "dia": "Sábado", "hora": "12:00 - 23:00" },
+      { "dia": "Domingo", "hora": "12:00 - 23:00"}
+    ],
+    "descripcion": "Restaurante y bar local con ambiente tradicional en el barrio de San Francisco.",
+    "lat": 20.4032641,
+    "lng": -90.148219
+  },
+  {
+    "nombre": "Tunich Ha’",
+    "direccion": "Calle 17 Col, San Román, 24910 Nunkiní, Camp.",
+    "telefono": "9985674329",
+    "imagen_principal": "lib/assets/images/NK/tunich_principal.jpg",
+    "imagenes": [
+      "lib/assets/images/NK/tunich1.jpg",
+      "lib/assets/images/NK/tunich2.jpg",
+      "lib/assets/images/NK/tunich3.jpg"
+    ],
+    "horario": [
+      { "dia": "Lunes", "hora": "Cerrado" },
+      { "dia": "Martes", "hora": "Cerrado" },
+      { "dia": "Miércoles", "hora": "Cerrado" },
+      { "dia": "Jueves", "hora": "Cerrado" },
+      { "dia": "Viernes", "hora": "Cerrado" },
+      { "dia": "Sábado", "hora": "09:00 - 17:00" },
+      { "dia": "Domingo", "hora": "09:00 - 17:00" }
+    ],
+    "descripcion": "Espacio gastronómico en el barrio de San Román, conocido por su ambiente local.",
+    "lat": 20.4021619,
+    "lng": -90.1447371
+  },
+  {
+    "nombre": "FILOMENA",
+    "direccion": "Diagonal 22 entre calle 15, San Francisco, 24910 Nunkiní, Camp.",
+    "telefono": "9961448951",
+    "imagen_principal": "lib/assets/images/NK/filomena_principal.jpg",
+    "imagenes": [
+      "lib/assets/images/NK/filomena1.jpg",
+      "lib/assets/images/NK/filomena2.jpg",
+      "lib/assets/images/NK/filomena3.jpg"
+    ],
+    "horario": [
+      { "dia": "Lunes", "hora": "Cerrado" },
+      { "dia": "Martes", "hora": "Cerrado" },
+      { "dia": "Miércoles", "hora": "Cerrado" },
+      { "dia": "Jueves", "hora": "Cerrado" },
+      { "dia": "Viernes", "hora": "19:00 - 23:00" },
+      { "dia": "Sábado", "hora": "19:00 - 23:00" },
+      { "dia": "Domingo", "hora": "19:00 - 23:00" }
+    ],
+    "descripcion": "Establecimiento local conocido por su oferta gastronómica nocturna en el barrio de San Francisco.",
+    "lat": 20.404036,
+    "lng": -90.150063
+  }
+  ]
+}

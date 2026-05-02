@@ -1,0 +1,23 @@
+{
+  "transporte": [
+    {
+      "nombre": "Combis Becal-Calkini",
+      "direccion": "C. 32 923, Zona Centro, 24935 Bécal, Camp.",
+      "telefono": "",
+      "imagen_principal": "lib/assets/images/BC/combis_principal.jpg",
+      "imagenes": [],
+      "horario": [
+        { "dia": "Lunes", "hora": "6:00 a 20:00" },
+        { "dia": "Martes", "hora": "6:00 a 20:00" },
+        { "dia": "Miércoles", "hora": "6:00 a 20:00" },
+        { "dia": "Jueves", "hora": "6:00 a 20:00" },
+        { "dia": "Viernes", "hora": "6:00 a 20:00" },
+        { "dia": "Sábado", "hora": "6:00 a 20:00" },
+        { "dia": "Domingo", "hora": "6:00 a 20:00" }
+      ],
+      "descripcion": "Servicio de taxis todos los dias.",
+      "lat": 20.44084,
+      "lng": -90.02866
+    }
+  ]
+}
